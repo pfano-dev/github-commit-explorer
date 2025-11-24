@@ -81,6 +81,8 @@ src/
 └── main.ts               # Application entry point
 ```
 
+
+
 ## API Endpoints Used
 
 The application uses the GitHub REST API (no authentication required):
